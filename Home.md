@@ -67,5 +67,49 @@
 </details>
 
 
+## 2. 아이템
+
+### ✔️ 2.1 아이템
+<details>
+	<summary>2.1 아이템 사진 📷</summary>
+	<div markdown="2.1">
+
+![](https://raw.githubusercontent.com/sangpyokim/nextjs-workout/main/pageImage/home/item.png)
+   </div>
+</details>
+
+- 아이템은 타이틀, 세트, 누적 시간이 존재
+- 클릭시 현재 선택된 아이템으로 선정
+- 현재 선택된 아이템은 한개
+
+### ✔️ 2.2 아이템 생성
+<details>
+	<summary>2.2 아이템 생성 사진 📷</summary>
+	<div markdown="2.2">
+
+![](https://raw.githubusercontent.com/sangpyokim/nextjs-workout/main/pageImage/home/makeItem.png)
+   </div>
+</details>
+
+- 추가 버튼 클릭시 아이템 생성
+- 타이틀을 입력해야 아이템 생성
+- esc키 입력으로 아이템 생성 취소
+- enter키 입력, 아이템 외부 클릭시 아이템 생성
+- 아이템 생성시 데이터베이스에 저장
+
+### ✔️ 2.3 아이템 수정, 삭제
+<details>
+	<summary>3. 아이템 수정, 삭제 사진 📷</summary>
+	<div markdown="2.3">
+
+![](https://raw.githubusercontent.com/sangpyokim/nextjs-workout/main/pageImage/home/updateItem.png)
+   </div>
+</details>
+
+- 수정: 아이템의 타이틀 변경 후 데이터베이스에 저장
+- 삭제: 아이템 완전 삭제
+
+
+
 
 

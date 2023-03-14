@@ -6,24 +6,24 @@ styled-components에서 제공하는 ThemeProvider로는 _Document 수정시 SSR
 현재 다크모드 개발완료이며, 화이트모드 작업중이다. 다른 테마도 생각 중이다.
 
 ## Dark Theme
-{
-  headerBackground: '#2d333b', <br/>
-  headerTextColor: 'rgba(205,217,229,0.7)',<br/>
-  background: '#22272e',<br/>
-  borderColor: 'rgba(205,217,229,0.1)',<br/>
-  textColor: '#adbac7',<br/>
-  textSubColor: '#768390cd',<br/>
-  buttonBackgroundColor: '#373e47',<br/>
-  toggleOn: '#316dca',<br/>
-  toggleOff: '#293F65',<br/>
-  toggleBackGroundOn: '#293F65',<br/>
-  toggleBackGroundOff: '#1D2128',<br/>
-  toggleBorderColor: '#565F6B',<br/>
-  inputColor: '#768390',<br/>
-  inputPlaceholderColor: '#636e7b',<br/>
-  inputBackgroundColor: '#2d333b',<br/>
-  buttonBGColorHover: '#444c56',<br/>
-  buttonBorderColorHover: '#768390',<br/>
+{<br/>
+&nbsp; &nbsp;  headerBackground: '#2d333b', <br/>
+&nbsp; &nbsp;  headerTextColor: 'rgba(205,217,229,0.7)',<br/>
+&nbsp; &nbsp;  background: '#22272e',<br/>
+&nbsp; &nbsp;  borderColor: 'rgba(205,217,229,0.1)',<br/>
+&nbsp; &nbsp;  textColor: '#adbac7',<br/>
+&nbsp; &nbsp;  textSubColor: '#768390cd',<br/>
+&nbsp; &nbsp;  buttonBackgroundColor: '#373e47',<br/>
+&nbsp; &nbsp;  toggleOn: '#316dca',<br/>
+&nbsp; &nbsp;  toggleOff: '#293F65',<br/>
+&nbsp; &nbsp;  toggleBackGroundOn: '#293F65',<br/>
+&nbsp; &nbsp;  toggleBackGroundOff: '#1D2128',<br/>
+&nbsp; &nbsp;  toggleBorderColor: '#565F6B',<br/>
+&nbsp; &nbsp;  inputColor: '#768390',<br/>
+&nbsp; &nbsp;  inputPlaceholderColor: '#636e7b',<br/>
+&nbsp; &nbsp;  inputBackgroundColor: '#2d333b',<br/>
+&nbsp; &nbsp;  buttonBGColorHover: '#444c56',<br/>
+&nbsp; &nbsp;  buttonBorderColorHover: '#768390',<br/>
 }<br/>
 
 ## Write Theme (개발중)

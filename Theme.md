@@ -7,24 +7,24 @@ styled-components에서 제공하는 ThemeProvider로는 _Document 수정시 SSR
 
 ## Dark Theme
 {
-  headerBackground: '#2d333b',
-  headerTextColor: 'rgba(205,217,229,0.7)',
-  background: '#22272e',
-  borderColor: 'rgba(205,217,229,0.1)',
-  textColor: '#adbac7',
-  textSubColor: '#768390cd',
-  buttonBackgroundColor: '#373e47',
-  toggleOn: '#316dca',
-  toggleOff: '#293F65',
-  toggleBackGroundOn: '#293F65',
-  toggleBackGroundOff: '#1D2128',
-  toggleBorderColor: '#565F6B',
-  inputColor: '#768390',
-  inputPlaceholderColor: '#636e7b',
-  inputBackgroundColor: '#2d333b',
-  buttonBGColorHover: '#444c56',
-  buttonBorderColorHover: '#768390',
-}
+  headerBackground: '#2d333b', <br/>
+  headerTextColor: 'rgba(205,217,229,0.7)',<br/>
+  background: '#22272e',<br/>
+  borderColor: 'rgba(205,217,229,0.1)',<br/>
+  textColor: '#adbac7',<br/>
+  textSubColor: '#768390cd',<br/>
+  buttonBackgroundColor: '#373e47',<br/>
+  toggleOn: '#316dca',<br/>
+  toggleOff: '#293F65',<br/>
+  toggleBackGroundOn: '#293F65',<br/>
+  toggleBackGroundOff: '#1D2128',<br/>
+  toggleBorderColor: '#565F6B',<br/>
+  inputColor: '#768390',<br/>
+  inputPlaceholderColor: '#636e7b',<br/>
+  inputBackgroundColor: '#2d333b',<br/>
+  buttonBGColorHover: '#444c56',<br/>
+  buttonBorderColorHover: '#768390',<br/>
+}<br/>
 
 ## Write Theme (개발중)
 
